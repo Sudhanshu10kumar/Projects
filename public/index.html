@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Stone Paper Scissors - MySQL</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<main class="container">
+  <h1>Stone • Paper • Scissor</h1>
+
+  <section class="auth">
+    <input id="usernameInput" placeholder="Username (for Guest play leave blank)" />
+    <input id="passwordInput" placeholder="Password (for register/login)" type="password" />
+    <div class="auth-buttons">
+      <button id="registerBtn">Register</button>
+      <button id="loginBtn">Login</button>
+      <button id="logoutBtn" style="display:none">Logout</button>
+    </div>
+    <p id="loggedInAs">Not logged in</p>
+  </section>
+
+  <div class="choices">
+    <button class="choice" data-move="rock">🪨 Rock</button>
+    <button class="choice" data-move="paper">📄 Paper</button>
+    <button class="choice" data-move="scissors">✂️ Scissors</button>
+  </div>
+
+  <div id="round" class="panel">
+    <p id="message">Choose your move to play a round.</p>
+    <p id="result"></p>
+  </div>
+
+  <div id="stats" class="panel">
+    <h3>Stats</h3>
+    <ul>
+      <li id="games">Games: <span id="gamesVal">-</span></li>
+      <li id="wins">Wins: <span id="winsVal">0</span></li>
+      <li id="losses">Losses: <span id="lossesVal">0</span></li>
+      <li id="ties">Ties: <span id="tiesVal">0</span></li>
+    </ul>
+    <button id="resetBtn">Reset My Stats</button>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

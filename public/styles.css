@@ -1,0 +1,10 @@
+:root{--bg:#111;--panel:#1f1f1f}
+*{box-sizing:border-box}
+body{background:var(--bg);color:#fff;font-family:system-ui,Segoe UI,Roboto,Arial;margin:0;padding:30px}
+.container{max-width:600px;margin:0 auto}
+input{padding:8px;margin:6px 0;width:100%;border-radius:6px;border:1px solid #333;background:#222;color:#fff}
+.auth-buttons{display:flex;gap:8px;margin-top:6px}
+.choices{display:flex;gap:12px;margin:18px 0}
+.choice{flex:1;padding:12px 16px;border-radius:8px;border:1px solid #333;background:var(--panel);color:#fff;font-size:16px;cursor:pointer}
+.panel{background:rgba(255,255,255,0.03);padding:12px;border-radius:8px;margin:12px 0}
+button{cursor:pointer}
